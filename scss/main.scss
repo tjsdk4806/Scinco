@@ -1,0 +1,99 @@
+@import "layout";
+@import "vars";
+
+.main-visual {
+  position: relative;
+  overflow: hidden;
+  height: 100dvh;
+  .main-slogan {
+    position: absolute;
+    left: 240px;
+    top: 55%;
+    transform: translateY(-50%);
+    z-index: 2;
+    color: #000;
+    font-size: 48px;
+    font-weight: 700;
+    p {
+      padding-top: 20px;
+      font-size: 36px;
+      font-weight: 500;
+    }
+  }
+  .visual01 {
+    width: 100%;
+    aspect-ratio: 16/9;
+    background-image: url(../images/main/main-visual01.png);
+    background-size: cover;
+  }
+  .visual02 {
+    width: 100%;
+    aspect-ratio: 16/9;
+    background-image: url(../images/main/main-visual02.png);
+    background-size: cover;
+  }
+  .visual03 {
+    background-size: cover;
+    width: 100%;
+    aspect-ratio: 16/9;
+    background-image: url(../images/main/main-visual03.jpg);
+  }
+  .swiper-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    bottom: 30px;
+    margin-bottom: 10px;
+  }
+  .swiper-pagination-bullet {
+    width: 80px;
+    height: 4px;
+    border-radius: 0;
+    background: $main-color;
+    opacity: 0.5;
+    transition: all 0.5s ease;
+  }
+  .swiper-pagination-bullet-active {
+    opacity: 1;
+  }
+}
+.section01 {
+  height: 100dvh;
+  background-color: #d9d9d9;
+  position: relative;
+  .product-txt {
+    position: absolute;
+    top: 150px;
+    left: 240px;
+    width: calc(100% - 480px);
+    p {
+      font-size: 16px;
+      font-weight: 500;
+    }
+    h2 {
+      font-size: 44px;
+      font-weight: 700;
+      padding-bottom: 20px;
+    }
+  }
+
+  .text-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    p {
+      color: $p-color;
+    }
+  }
+  .btn-more {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid #000;
+    padding: 10px 30px;
+    border-radius: 50px;
+    white-space: nowrap;
+  }
+}
