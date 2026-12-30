@@ -144,6 +144,70 @@ body {
   display: flex;
 }
 
+.footer {
+  background-color: #271b30;
+  color: #fff;
+  font-size: 14px;
+}
+.footer .container {
+  display: flex;
+  padding: 130px 240px;
+}
+.footer .footer-logo img {
+  width: 156px;
+  height: auto;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+.footer .info {
+  padding-left: 210px;
+}
+.footer .link a {
+  transition: all 0.3s ease;
+}
+.footer .link a:hover {
+  color: #a166ce;
+}
+.footer .link a::after {
+  content: "";
+  display: inline-flex;
+  width: 1px;
+  height: 12px;
+  background-color: #fff;
+  margin: 0 20px;
+}
+.footer .link a:last-child:after {
+  display: none;
+}
+.footer dl {
+  gap: 5px;
+  margin-top: 20px;
+}
+.footer dl .info-box {
+  display: flex;
+}
+.footer dl .info-box dt {
+  padding: 0 15px;
+}
+.footer dl .info-box dt:first-child {
+  padding-left: 0;
+}
+.footer .sns {
+  position: absolute;
+  right: 240px;
+  padding-top: 60px;
+  display: flex;
+  gap: 20px;
+}
+.footer .sns img {
+  width: 40px;
+  height: auto;
+  -o-object-fit: contain;
+     object-fit: contain;
+  border-radius: 5px;
+  background-color: #4d3660;
+}
+
 .main-visual {
   position: relative;
   overflow: hidden;
